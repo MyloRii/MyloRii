@@ -8,7 +8,7 @@ I care about platforms that are boring in production and pleasant to use: codifi
 - 🔭 **Currently building:** a GitOps homelab platform on Talos, Cilium, Flux CD and the Grafana LGTM stack
 - 🤖 **Exploring:** AI-assisted platform engineering, applied to IaC, automation and ops runbooks
 - 📄 **CV:** [work.mylorii.dev/cv](https://work.mylorii.dev/cv)
-- 💬 **Reach me:** [LinkedIn](https://www.linkedin.com/in/andrii-shumylo-141b00b1/)
+- 💬 **Reach me:** [LinkedIn](https://www.linkedin.com/in/andrii-shumylo)
 
 ---
 
