@@ -1,14 +1,18 @@
 ### Hi, I'm Andrii 👋
 
-**Platform Engineer** in Stockholm, Sweden. I build and run cloud-native platforms on **AWS** and **Kubernetes**, managed as code with **Terraform** and shipped through automated, observable pipelines.
+I'm a **Platform Engineer** in Stockholm, Sweden, with a DevOps background and eleven years in software. I build and run cloud platforms on **AWS**: **Kubernetes** on Amazon EKS, infrastructure as code with **Terraform**, CI/CD, monitoring and **Linux**.
 
-I care about platforms that are boring in production and pleasant to use: codified, observable, secure by default, and self-service where it counts. Before platform work I spent over a decade in test automation, so I build with a quality-first mindset: test what you ship, automate what you repeat, and measure what you run.
+I came to platform work after more than nine years in quality and test automation.
 
-- 🏗️ **Day to day:** AWS and Kubernetes infrastructure, Terraform modules, CI/CD platforms, platform reliability, developer self-service
-- 🔭 **Currently building:** a GitOps homelab platform on Talos, Cilium, Flux CD and the Grafana LGTM stack
-- 🤖 **Exploring:** AI-assisted platform engineering, applied to IaC, automation and ops runbooks
-- 📄 **CV:** [work.mylorii.dev/cv](https://work.mylorii.dev/cv)
-- 💬 **Reach me:** [LinkedIn](https://www.linkedin.com/in/andrii-shumylo)
+- **Day to day:** AWS and Kubernetes infrastructure, Terraform, CI/CD pipelines, monitoring and self-service tooling for developers
+- **CV and portfolio:** [work.mylorii.dev](https://work.mylorii.dev)
+- **Contact:** [LinkedIn](https://www.linkedin.com/in/andrii-shumylo)
+
+#### Private projects
+
+- **Homelab:** a three-node Kubernetes (k3s) platform on my own hardware, run from Git with Flux CD. It has Cilium, Gateway API, PostgreSQL, Kafka and Valkey, with monitoring in Grafana Cloud. Images are scanned with Trivy and signed with cosign.
+- **Skills in demand:** a Python and FastAPI app that shows which skills Swedish employers ask for in platform, DevOps and cloud roles. A local AI model in Ollama turns public job ads into structured data, and PostgreSQL stores it.
+- **Desktop assistant:** a native chat app for Linux and macOS that uses the same local model server.
 
 ---
 
@@ -43,8 +47,6 @@ I care about platforms that are boring in production and pleasant to use: codifi
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 <sub>Background in quality engineering: Playwright, Grafana k6, test strategy.</sub>
-
----
 
 #### Certifications
 ![KCNA](https://img.shields.io/badge/KCNA-Kubernetes_and_Cloud_Native_Associate-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
