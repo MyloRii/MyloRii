@@ -11,7 +11,7 @@ I came to platform work after more than nine years in quality and test automatio
 #### Private projects
 
 - **Homelab:** a three-node Kubernetes (k3s) platform on my own hardware, run from Git with Flux CD. It has Cilium, Gateway API, PostgreSQL, Kafka and Valkey, with monitoring in Grafana Cloud. Images are scanned with Trivy and signed with cosign.
-- **Skills in demand:** a Python and FastAPI app that shows which skills Swedish employers ask for in platform, DevOps and cloud roles. A local AI model in Ollama turns public job ads into structured data, and PostgreSQL stores it.
+- **Skills in demand:** a Python app that shows which skills Swedish employers ask for in platform, DevOps and cloud roles. A local AI model in Ollama turns public job ads into structured data, and PostgreSQL stores it.
 - **Desktop assistant:** a native chat app for Linux and macOS that uses the same local model server.
 
 ---
